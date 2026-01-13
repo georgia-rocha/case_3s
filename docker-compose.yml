@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+  app:
+    build: .
+    container_name: case_3s_python
+    volumes:
+      - .:/app
+    working_dir: /app
